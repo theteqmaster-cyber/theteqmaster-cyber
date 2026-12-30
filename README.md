@@ -1,12 +1,13 @@
 # Hi, I'm Mphathisi Ndlovu 👋
 
-**Computer Science @ NUST Zimbabwe · Full-Stack & Systems Architect · Founder @ M.P.A.S · Team Lead @ iDevMight29K**  
+**BSc Computer Science @ NUST Zimbabwe (Software Development Club) · Full-Stack & Systems Architect · Founder @ M.P.A.S · Team Lead @ iDevMight29K**  
 *Also building under `Teqmaster`, `Mphatic`, and `@theteqmaster-cyber`.*
 
 I architect local-first operating systems, low-footprint AI tools, LAN infrastructure, Flutter mobile suites, and resilient web platforms engineered for real-world hardware and bandwidth constraints in Bulawayo, Zimbabwe — and beyond.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mphathisi.com-0f172a?style=flat-square&logo=google-chrome&logoColor=white)](https://mphathisi.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mphathisi.com-0f172a?style=flat-square&logo=google-chrome&logoColor=white)](https://www.mphathisi.com)
 [![CV](https://img.shields.io/badge/CV-cv.mphathisi.com-1e293b?style=flat-square&logo=readthedocs&logoColor=white)](https://cv.mphathisi.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mphathisi_Ndlovu-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mphathisi-ndlovu-205399371)
 [![iDevMight29K Hub](https://img.shields.io/badge/M.P.A.S-iDevMight29K_Hub-065f46?style=flat-square)](https://idevmight29k.vercel.app)
 [![Engineering Blog](https://img.shields.io/badge/Blog-iDevMight29K_Journal-047857?style=flat-square)](https://idevmight29kblog.vercel.app)
 [![Email](https://img.shields.io/badge/Contact-dev%40mphathisi.com-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:dev@mphathisi.com)
